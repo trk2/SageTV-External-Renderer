@@ -1,0 +1,15 @@
+# build output
+build/
+dist/
+*.class
+
+# release downloads (attach these to a GitHub release instead)
+*.zip
+*.jar
+
+# editor and OS files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store

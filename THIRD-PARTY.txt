@@ -1,0 +1,6 @@
+This plugin uses JNA (Java Native Access) to call Windows APIs.
+
+  JNA 5.19.1 - https://github.com/java-native-access/jna
+  Dual licensed under the Apache License 2.0 and the GNU LGPL 2.1 or later.
+
+jna-5.19.1.jar is included unmodified in the release download.
